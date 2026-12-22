@@ -61,6 +61,22 @@ Every dashboard I build helps me improve my analytical thinking and develop a st
 
 This is an independent portfolio project and is not an official Zomato dashboard.
 
+______________________________________________________________________________________________________________________________________________________________________________
+📸 Dashboard Screenshots
+
+Home Page
+<img width="509" height="280" alt="home page" src="https://github.com/user-attachments/assets/59d0fed3-13ae-4907-a4a6-44e35951fe12" />
+
+Overview Page
+<img width="509" height="290" alt="overview" src="https://github.com/user-attachments/assets/0004bb7a-f7f2-4ec9-8205-7d060f90f080" />
+
+City Performance Page
+<img width="508" height="286" alt="city" src="https://github.com/user-attachments/assets/a160e374-1660-4ac8-bea6-942f2c82d131" />
+
+User Performance Page
+<img width="507" height="287" alt="user performance" src="https://github.com/user-attachments/assets/54f056be-8ac0-4310-b7c1-9acc8fe8357b" />
+______________________________________________________________________________________________________________________________________________________________________________
+
 I would love to hear your feedback and suggestions!
 
 #PowerBI #DataAnalytics #DataVisualization #BusinessIntelligence #Zomato #DashboardDesign #SalesAnalytics #CustomerAnalytics #DataAnalyst #PortfolioProject
